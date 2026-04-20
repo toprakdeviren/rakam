@@ -1,0 +1,35 @@
+# build artifacts
+build/
+*.o
+*.a
+*.d
+*.so
+*.dylib
+
+# Python (metadata generator)
+__pycache__/
+*.pyc
+*.pyo
+
+# editors / tools
+.vscode/
+.idea/
+.cache/
+*.swp
+*.swo
+*~
+compile_commands.json
+tags
+cscope.out
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# coverage / profiling
+*.gcda
+*.gcno
+*.gcov
+core
+vgcore.*
+perf.data*
